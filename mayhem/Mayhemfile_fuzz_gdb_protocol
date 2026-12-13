@@ -1,0 +1,9 @@
+project: savantenvs/rr
+target: fuzz-gdb-protocol
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-gdb-protocol/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_gdb_protocol @@
+    afl: true
+    timeout: 5

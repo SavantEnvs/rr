@@ -1,0 +1,3 @@
+/build-fuzz/
+/build-afl/
+/build-tests/
