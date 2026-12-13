@@ -1,0 +1,9 @@
+project: savantenvs/rr
+target: fuzz-trace-dump
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-trace-dump/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_trace_dump @@
+    afl: true
+    timeout: 5

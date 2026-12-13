@@ -1,0 +1,9 @@
+project: savantenvs/rr
+target: fuzz-elf-sources
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-elf-sources/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_elf_sources
+    libfuzzer: true
+    timeout: 5
